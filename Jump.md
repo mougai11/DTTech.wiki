@@ -91,5 +91,5 @@ You are advised to review this Privacy Policy periodically for any changes. Chan
 Contact Us
 
 If you have any questions about this Privacy Policy, please contact us:
-
+#external#http://www.baidu.com#external#
 By email: john.h2@energyvillas.com
